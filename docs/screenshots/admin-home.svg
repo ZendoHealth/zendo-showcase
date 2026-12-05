@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-label="Placeholder wireframe of the admin home">
+  <rect width="960" height="600" fill="#0c0e0b"/>
+  <rect x="32" y="28" width="896" height="96" rx="16" fill="#e3d3b7"/>
+  <rect x="32" y="28" width="8" height="96" rx="4" fill="#5e8a64"/>
+  <text x="60" y="68" font-family="Georgia, serif" font-size="28" fill="#1c211d">AMY</text>
+  <text x="60" y="96" font-family="system-ui, sans-serif" font-size="15" fill="#2f3630">Company admin · placeholder wireframe</text>
+  <text x="760" y="78" font-family="system-ui, sans-serif" font-size="13" fill="#3d4640">Signed in · office role</text>
+  <rect x="32" y="148" width="280" height="150" rx="14" fill="#1c211d" stroke="#e3d3b7" stroke-opacity="0.25"/>
+  <text x="52" y="182" font-family="system-ui, sans-serif" font-size="13" fill="#b8d5aa">Inquiries this week</text>
+  <text x="52" y="230" font-family="Georgia, serif" font-size="40" fill="#faf6ef">—</text>
+  <text x="52" y="268" font-family="system-ui, sans-serif" font-size="13" fill="#c4b293">Counts only</text>
+  <rect x="340" y="148" width="280" height="150" rx="14" fill="#1c211d" stroke="#e3d3b7" stroke-opacity="0.25"/>
+  <text x="360" y="182" font-family="system-ui, sans-serif" font-size="13" fill="#b8d5aa">Close freshness</text>
+  <text x="360" y="230" font-family="Georgia, serif" font-size="40" fill="#faf6ef">Current</text>
+  <text x="360" y="268" font-family="system-ui, sans-serif" font-size="13" fill="#c4b293">Watchdog · morning check</text>
+  <rect x="648" y="148" width="280" height="150" rx="14" fill="#1c211d" stroke="#e3d3b7" stroke-opacity="0.25"/>
+  <text x="668" y="182" font-family="system-ui, sans-serif" font-size="13" fill="#b8d5aa">Awaiting a human</text>
+  <text x="668" y="230" font-family="Georgia, serif" font-size="40" fill="#faf6ef">0</text>
+  <text x="668" y="268" font-family="system-ui, sans-serif" font-size="13" fill="#c4b293">Money and access only</text>
+  <rect x="32" y="322" width="896" height="220" rx="14" fill="#141816" stroke="#e3d3b7" stroke-opacity="0.18"/>
+  <text x="52" y="358" font-family="system-ui, sans-serif" font-size="14" fill="#e3d3b7">Today</text>
+  <text x="52" y="400" font-family="system-ui, sans-serif" font-size="16" fill="#faf6ef">Agent proposals sit here until an office role approves, edits, or rejects them.</text>
+  <text x="52" y="436" font-family="system-ui, sans-serif" font-size="16" fill="#c4b293">No names, notes, or amounts are drawn in this placeholder.</text>
+  <rect x="52" y="470" width="160" height="40" rx="20" fill="#e3d3b7"/>
+  <text x="132" y="496" text-anchor="middle" font-family="system-ui, sans-serif" font-size="14" fill="#1c211d">Review queue</text>
+</svg>
