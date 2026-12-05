@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="640" viewBox="0 0 960 640" role="img" aria-label="Placeholder diagram of the bot chain of command">
+  <rect width="960" height="640" fill="#0c0e0b"/>
+  <text x="48" y="48" font-family="Georgia, serif" font-size="28" fill="#e3d3b7">Bot fleet</text>
+  <text x="48" y="76" font-family="system-ui, sans-serif" font-size="14" fill="#c4b293">Placeholder · asks move up only through Jim</text>
+  <rect x="360" y="100" width="240" height="52" rx="12" fill="#e3d3b7"/>
+  <text x="480" y="132" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" fill="#1c211d">Human owner</text>
+  <line x1="480" y1="152" x2="480" y2="184" stroke="#5e8a64" stroke-width="2"/>
+  <rect x="330" y="184" width="300" height="56" rx="12" fill="#1c211d" stroke="#5e8a64"/>
+  <text x="480" y="218" text-anchor="middle" font-family="system-ui, sans-serif" font-size="16" fill="#faf6ef">Jim · Chief of Staff</text>
+  <line x1="400" y1="240" x2="160" y2="300" stroke="#5e8a64" stroke-width="2"/>
+  <line x1="480" y1="240" x2="480" y2="300" stroke="#5e8a64" stroke-width="2"/>
+  <line x1="560" y1="240" x2="800" y2="300" stroke="#5e8a64" stroke-width="2"/>
+  <rect x="48" y="300" width="220" height="64" rx="12" fill="#141816" stroke="#e3d3b7" stroke-opacity="0.35"/>
+  <text x="158" y="328" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" fill="#faf6ef">Jarvis</text>
+  <text x="158" y="348" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#c4b293">Assistant</text>
+  <rect x="370" y="300" width="220" height="64" rx="12" fill="#141816" stroke="#e3d3b7" stroke-opacity="0.35"/>
+  <text x="480" y="328" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" fill="#faf6ef">Pam</text>
+  <text x="480" y="348" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#c4b293">Product Owner</text>
+  <rect x="692" y="300" width="220" height="64" rx="12" fill="#141816" stroke="#e3d3b7" stroke-opacity="0.35"/>
+  <text x="802" y="328" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" fill="#faf6ef">Brain</text>
+  <text x="802" y="348" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#c4b293">Fleet memory</text>
+  <line x1="480" y1="364" x2="300" y2="440" stroke="#7ca982" stroke-width="2"/>
+  <line x1="802" y1="364" x2="660" y2="440" stroke="#7ca982" stroke-width="2"/>
+  <rect x="180" y="440" width="240" height="64" rx="12" fill="#141816" stroke="#e3d3b7" stroke-opacity="0.35"/>
+  <text x="300" y="468" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" fill="#faf6ef">Engineering · Ops · Billing</text>
+  <text x="300" y="488" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#c4b293">Division leads and specialists</text>
+  <rect x="540" y="440" width="240" height="64" rx="12" fill="#141816" stroke="#e3d3b7" stroke-opacity="0.35"/>
+  <text x="660" y="468" text-anchor="middle" font-family="system-ui, sans-serif" font-size="15" fill="#faf6ef">Doc</text>
+  <text x="660" y="488" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" fill="#c4b293">Bot doctors, via Brain</text>
+  <text x="48" y="560" font-family="system-ui, sans-serif" font-size="14" fill="#b8d5aa">Telepathy</text>
+  <text x="48" y="584" font-family="system-ui, sans-serif" font-size="14" fill="#c4b293">Cross-division work is one coded handoff line in the fleet channel. A Relay webhook wakes the named bot.</text>
+  <text x="48" y="612" font-family="system-ui, sans-serif" font-size="14" fill="#c4b293">Bob is the billing specialist. The billing app and Bob share the name BOB.</text>
+</svg>
