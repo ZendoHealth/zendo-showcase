@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="600" viewBox="0 0 960 600" role="img" aria-label="Placeholder wireframe of a finance close queue">
+  <rect width="960" height="600" fill="#0c0e0b"/>
+  <rect x="32" y="28" width="896" height="96" rx="16" fill="#e3d3b7"/>
+  <rect x="32" y="28" width="8" height="96" fill="#5e8a64"/>
+  <text x="60" y="68" font-family="Georgia, serif" font-size="28" fill="#1c211d">Close queue</text>
+  <text x="60" y="96" font-family="system-ui, sans-serif" font-size="15" fill="#2f3630">BOB proposes · a human approves · placeholder</text>
+  <rect x="32" y="148" width="896" height="400" rx="14" fill="#141816" stroke="#e3d3b7" stroke-opacity="0.18"/>
+  <text x="56" y="188" font-family="system-ui, sans-serif" font-size="13" fill="#b8d5aa">PERIOD</text>
+  <text x="280" y="188" font-family="system-ui, sans-serif" font-size="13" fill="#b8d5aa">FRESHNESS</text>
+  <text x="500" y="188" font-family="system-ui, sans-serif" font-size="13" fill="#b8d5aa">PROPOSAL</text>
+  <text x="740" y="188" font-family="system-ui, sans-serif" font-size="13" fill="#b8d5aa">OWNER</text>
+  <line x1="52" y1="204" x2="908" y2="204" stroke="#e3d3b7" stroke-opacity="0.2"/>
+  <text x="56" y="248" font-family="system-ui, sans-serif" font-size="16" fill="#faf6ef">This week</text>
+  <text x="280" y="248" font-family="system-ui, sans-serif" font-size="16" fill="#7ca982">Current</text>
+  <text x="500" y="248" font-family="system-ui, sans-serif" font-size="16" fill="#faf6ef">Ready for review</text>
+  <text x="740" y="248" font-family="system-ui, sans-serif" font-size="16" fill="#e3d3b7">Billing lead</text>
+  <text x="56" y="304" font-family="system-ui, sans-serif" font-size="16" fill="#faf6ef">Last week</text>
+  <text x="280" y="304" font-family="system-ui, sans-serif" font-size="16" fill="#7ca982">Closed</text>
+  <text x="500" y="304" font-family="system-ui, sans-serif" font-size="16" fill="#faf6ef">Approved</text>
+  <text x="740" y="304" font-family="system-ui, sans-serif" font-size="16" fill="#e3d3b7">Office role</text>
+  <text x="56" y="360" font-family="system-ui, sans-serif" font-size="16" fill="#faf6ef">Prior month</text>
+  <text x="280" y="360" font-family="system-ui, sans-serif" font-size="16" fill="#c4b293">Check</text>
+  <text x="500" y="360" font-family="system-ui, sans-serif" font-size="16" fill="#faf6ef">Waiting on books</text>
+  <text x="740" y="360" font-family="system-ui, sans-serif" font-size="16" fill="#e3d3b7">Bob</text>
+  <text x="56" y="460" font-family="system-ui, sans-serif" font-size="14" fill="#c4b293">Amounts, payer rates, and account names are omitted from this placeholder.</text>
+  <text x="56" y="492" font-family="system-ui, sans-serif" font-size="14" fill="#c4b293">QuickBooks remains the book of record. The queue stores a proposal, not a second set of books.</text>
+</svg>
