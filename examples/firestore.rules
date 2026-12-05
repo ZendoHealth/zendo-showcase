@@ -1,0 +1,41 @@
+rules_version = '2';
+// Illustrative deny-by-default rules for a company admin app.
+// Rewritten for this showcase. This is not a production ruleset.
+// Unmatched paths are denied. The clinical tree is denied explicitly.
+// Ops reads require a signed-in role claim. Writes require admin.
+service cloud.firestore {
+  match /databases/{database}/documents {
+    function signedIn() {
+      return request.auth != null;
+    }
+
+    function role() {
+      return signedIn()
+        && request.auth.token.keys().hasAny(['role'])
+        && request.auth.token.role is string
+        ? request.auth.token.role
+        : '';
+    }
+
+    function isAdmin() {
+      return role() == 'admin';
+    }
+
+    match /ops/{docId} {
+      allow read: if role() in ['admin', 'billing', 'office'];
+      allow create, update: if isAdmin()
+        && request.resource.data.keys().hasOnly(['status', 'updatedAt'])
+        && request.resource.data.status is string
+        && request.resource.data.status.size() < 40;
+      allow delete: if false;
+    }
+
+    match /clinical/{document=**} {
+      allow read, write: if false;
+    }
+
+    match /{document=**} {
+      allow read, write: if false;
+    }
+  }
+}
